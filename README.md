@@ -9,6 +9,9 @@ FSD MT2 Practical Examination
 
 | Service | Link | 
 
+## Frontend https://fsd3-mt2-2ygd.onrender.com/
+## Backend  https://campus-event-6i0i.onrender.com/
+
 ## Tech Stack
 React (Vite), Node.js, Express.js, MongoDB, Mongoose
 
